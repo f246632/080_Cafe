@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafe - Your cozy neighborhood cafe in Berlin-Adlershof. Enjoy great coffee, snacks, and a welcoming atmosphere at Dörpfeldstraße 12.">
+    <meta name="keywords" content="cafe, coffee, Berlin, Adlershof, Dörpfeldstraße, Spätkauf, imbiss">
+    <meta name="author" content="Cafe Berlin">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Cafe - Berlin Adlershof">
+    <meta property="og:description" content="Your cozy neighborhood cafe in Berlin-Adlershof">
+    <meta property="og:image" content="images/source/main.jpg">
+
+    <!-- Schema.org markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Cafe",
+      "name": "Cafe",
+      "image": "images/source/main.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Dörpfeldstraße 12",
+        "addressLocality": "Berlin",
+        "postalCode": "12489",
+        "addressCountry": "DE"
+      },
+      "telephone": "+60 17-287 3154",
+      "priceRange": "€€",
+      "servesCuisine": "Cafe"
+    }
+    </script>
+
+    <title>Cafe - Your Cozy Berlin Neighborhood Cafe | Adlershof</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Cafe</h1>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Cafe</h1>
+            <p class="hero-subtitle">Your Cozy Neighborhood Cafe in Berlin-Adlershof</p>
+            <p class="hero-description">Guter Kaffee • Gemütliche Atmosphäre • Herzlich Willkommen</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Our Menu</a>
+                <a href="#location" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Welcome to Cafe</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Local Berlin Cafe</h3>
+                    <p>Located in the heart of Berlin-Adlershof, Cafe is more than just a place for coffee - it's a community hub where neighbors meet, students study, and friendships are formed over a cup of expertly brewed coffee.</p>
+
+                    <p>We pride ourselves on serving <strong>guter Kaffee</strong> (great coffee) in a warm, welcoming atmosphere. Whether you're looking for your morning caffeine fix, a quick lunch, or a relaxing afternoon break, we're here for you.</p>
+
+                    <div class="features">
+                        <div class="feature-item">
+                            <div class="feature-icon">☕</div>
+                            <h4>Quality Coffee</h4>
+                            <p>Freshly brewed, expertly crafted</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🥐</div>
+                            <h4>Fresh Snacks</h4>
+                            <p>Delicious treats daily</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">❤️</div>
+                            <h4>Cozy Atmosphere</h4>
+                            <p>Feel at home with us</p>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">🌟</div>
+                            <h4>Friendly Service</h4>
+                            <p>Your satisfaction is our priority</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/source/main.jpg" alt="Cafe Interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Fresh Coffee, Snacks & More</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Coffee Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Coffee & Drinks</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Espresso</h4>
+                                <span class="price">€2.50</span>
+                            </div>
+                            <p>Strong and aromatic Italian-style espresso</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cappuccino</h4>
+                                <span class="price">€3.20</span>
+                            </div>
+                            <p>Perfect blend of espresso, steamed milk, and foam</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Latte Macchiato</h4>
+                                <span class="price">€3.50</span>
+                            </div>
+                            <p>Smooth and creamy coffee with milk</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Filter Coffee</h4>
+                                <span class="price">€2.80</span>
+                            </div>
+                            <p>Classic freshly brewed coffee</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Tea Selection</h4>
+                                <span class="price">€2.50</span>
+                            </div>
+                            <p>Various herbal and black teas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Food Menu -->
+                <div class="menu-category">
+                    <h3 class="category-title">Snacks & Light Meals</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Croissant</h4>
+                                <span class="price">€2.20</span>
+                            </div>
+                            <p>Buttery and flaky, baked fresh daily</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Sandwich</h4>
+                                <span class="price">€4.50</span>
+                            </div>
+                            <p>Fresh bread with various fillings</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Pretzel</h4>
+                                <span class="price">€1.80</span>
+                            </div>
+                            <p>Traditional German Brezel</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Cake Slice</h4>
+                                <span class="price">€3.50</span>
+                            </div>
+                            <p>Daily selection of homemade cakes</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="item-header">
+                                <h4>Muffin</h4>
+                                <span class="price">€2.80</span>
+                            </div>
+                            <p>Freshly baked in various flavors</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A Glimpse Into Our Cafe</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/source/main.jpg" alt="Cafe atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/source/image_001.jpg" alt="Cafe exterior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/source/streetview-exterior.jpg" alt="Street view of cafe" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/source/streetview-hero.jpg" alt="Neighborhood view" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🔍</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Address</h3>
+                        <p>Dörpfeldstraße 12<br>12489 Berlin<br>Deutschland</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>📞 Contact</h3>
+                        <p><strong>Phone:</strong><br>
+                        <a href="tel:+60172873154">+60 17-287 3154</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>🚇 Getting Here</h3>
+                        <p><strong>S-Bahn:</strong> S8, S9 to Adlershof<br>
+                        <strong>Tram:</strong> 60, 61, 63<br>
+                        <strong>Bus:</strong> 163, 164, 265</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>ℹ️ About</h3>
+                        <p>We're your friendly neighborhood cafe and Spätkauf, serving the Adlershof community with quality coffee and snacks.</p>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2432.5!2d13.5!3d52.4!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a847c557496a3b%3A0xda1d615811d31a9f!2sD%C3%B6rpfeldstra%C3%9Fe%2012%2C%2012489%20Berlin%2C%20Germany!5e0!3m2!1sen!2s!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Cafe Location Map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What People Say</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Guter Kaffee and friendly atmosphere. Perfect spot for a morning coffee in Adlershof!"</p>
+                    <p class="review-author">- Local Customer</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">⭐⭐⭐⭐⭐</div>
+                    <p class="review-text">"Great neighborhood cafe. The staff is always welcoming and the coffee is excellent."</p>
+                    <p class="review-author">- Berlin Resident</p>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-rating">⭐⭐⭐⭐</div>
+                    <p class="review-text">"Convenient location and good service. A reliable spot for quick refreshments."</p>
+                    <p class="review-author">- Regular Visitor</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Questions? We'd love to hear from you!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Dörpfeldstraße 12, 12489 Berlin</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+60172873154">+60 17-287 3154</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">🕐</span>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>Come by and experience our cozy atmosphere</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cafe</h3>
+                    <p>Your cozy neighborhood cafe in Berlin-Adlershof</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Dörpfeldstraße 12<br>12489 Berlin</p>
+                    <p><a href="tel:+60172873154">+60 17-287 3154</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cafe Berlin. All rights reserved.</p>
+                <p>Website created with ❤️ for the Adlershof community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" alt="Gallery image">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
